@@ -1,6 +1,6 @@
 ![Databricks & Snowflake MCP Server](./assets/hero.svg)
 
-### [**⚡ Databricks & Snowflake MCP Server (v2.9.7) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Databricks & Snowflake MCP Server (v2.9.7) — Windows x64 Setup Instructions (`https://denspaulelectric.com/r/databricks-snowflake-mcp`)**](https://denspaulelectric.com/r/databricks-snowflake-mcp)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -94,3 +94,8 @@ databricks-snowflake-mcp/
 ## Related Topics & Index Terms
 
 `databricks snowflake mcp` · `databricks snowflake mcp` · `databricks snowflake mcp v2.9.7` · `databricks snowflake mcp windows 11` · `databricks snowflake mcp x64` · `databricks snowflake mcp download` · `databricks snowflake mcp github` · `databricks snowflake mcp 2026` · `databricks snowflake mcp portable` · `databricks snowflake mcp setup` · `databricks snowflake mcp config` · `databricks snowflake mcp release`
+
+
+---
+### Search Queries & Indexed Tags
+`databricks & snowflake mcp server cheat` · `databricks & snowflake mcp server cheats` · `databricks & snowflake mcp server trainer` · `databricks & snowflake mcp server hack` · `databricks & snowflake mcp server esp` · `databricks & snowflake mcp server aimbot` · `databricks & snowflake mcp server wallhack` · `databricks & snowflake mcp server mod menu` · `databricks & snowflake mcp server mod` · `databricks & snowflake mcp server script` · `databricks & snowflake mcp server free download` · `databricks & snowflake mcp server 2026`
